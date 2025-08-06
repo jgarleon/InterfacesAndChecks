@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.24+commit.e11b9ed9"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "num1_",
+						"type": "uint256"
+					}
+				],
+				"name": "setResultado",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/programa/SCConectados/Interfaces/IResultado.sol": "IResultado"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/programa/SCConectados/Interfaces/IResultado.sol": {
+			"keccak256": "0x890166545fa58c4688c08fd0cc0a22fab4ef70b52191b98c3a0fcbed4e51fa75",
+			"license": "LGPL-3.0-only",
+			"urls": [
+				"bzz-raw://56cd6bc05b7103f298f2466dd250cf7be6edd1b4acd195bbe8406f8b9b5cad49",
+				"dweb:/ipfs/Qmd4a4ZiLPofYtyQD3S57ZGN7kCHqBecXH8VNGmHw74qjA"
+			]
+		}
+	},
+	"version": 1
+}
